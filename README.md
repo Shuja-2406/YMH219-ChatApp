@@ -12,7 +12,7 @@
 ## 3. Kurulum ve Çalıştırma Adımları
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone https://github.com/<kullanici-adiniz>/YMH219-ChatApp.git
+   git clone https://github.com/Shuja-2406/YMH219-ChatApp.git
    ```
 2. `YMH219-ChatApp.sln` dosyasını **Visual Studio 2022** ile açın ve **F5** ile çalıştırın.
 3. Açılan başlatıcı pencereden önce **"Sunucu Penceresi Aç"** butonuna tıklayıp `5000` portunda **Sunucuyu Başlat** deyin.
